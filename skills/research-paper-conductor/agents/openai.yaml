@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research & Paper Conductor"
+  short_description: "Research, evidence, writing, review, and submission checks"
+  default_prompt: "Use $research-paper-conductor to structure our research story, audit claim-evidence parity, and guide manuscript preparation."
